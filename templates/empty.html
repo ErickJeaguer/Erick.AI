@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>ErickAi - Términos y Privacidad</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header class="header">
+                <a href="/" class="logo-title" id="home-link">
+                        <span class="logo">
+                                <!-- SVG Tigre -->
+                                <svg width="44" height="44" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="32" cy="32" r="32" fill="#F59E42"/>
+                                    <ellipse cx="32" cy="40" rx="16" ry="12" fill="#fff"/>
+                                    <ellipse cx="24" cy="32" rx="4" ry="6" fill="#fff"/>
+                                    <ellipse cx="40" cy="32" rx="4" ry="6" fill="#fff"/>
+                                    <ellipse cx="24" cy="32" rx="2" ry="3" fill="#222"/>
+                                    <ellipse cx="40" cy="32" rx="2" ry="3" fill="#222"/>
+                                    <path d="M32 44 Q34 46 36 44" stroke="#222" stroke-width="2" fill="none"/>
+                                    <path d="M16 24 Q20 20 24 24" stroke="#222" stroke-width="2" fill="none"/>
+                                    <path d="M48 24 Q44 20 40 24" stroke="#222" stroke-width="2" fill="none"/>
+                                    <path d="M32 16 Q32 24 32 32" stroke="#222" stroke-width="2" fill="none"/>
+                                </svg>
+                        </span>
+                        <span class="title">ErickAi</span>
+                </a>
+    <script>
+        // Recargar si ya está en index
+        document.getElementById('home-link').onclick = function(e) {
+            if (window.location.pathname === '/') {
+                e.preventDefault();
+                window.location.reload();
+            }
+        };
+    </script>
+    </header>
+    <main>
+        <div class="chatbox" style="text-align:center;">
+            <h2 style="margin-bottom:18px;">aun no tenemos Xd</h2>
+            <img src="/static/technical.jpg" alt="Technical difficulties" style="max-width:340px;width:100%;border-radius:16px;box-shadow:0 2px 12px rgba(0,0,0,0.12);margin-bottom:18px;">
+        </div>
+    </main>
+</body>
+</html>
